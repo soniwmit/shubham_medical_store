@@ -1,0 +1,6 @@
+{
+  "name": "Shubham Medical Store",
+  "description": "Your Trusted Pharmacy in Belaganj, Bihar - Providing genuine medicines, healthcare products, baby care, surgical supplies, and daily medical essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
